@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "linux-drag-release-fix",
+    "name": "Interface: Linux Drag Release Fix",
+    "version": "0.1.0-dev.1",
+    "author": "eynsai",
+    "description": "On Linux, the pointer reappears where a drag ended instead of where it started, and after an automation curvature drag it reappears on the curve.",
+    "area": "Interface",
+    "homepage": "https://github.com/eynsai/bitwig-mods/tree/main/linux-drag-release-fix",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.4",
+    "platform": "linux",
+    "architecture": "x64"
+  },
+  "resources": {
+    "readme": { "kind": "file", "path": "README.md", "media_type": "text/markdown" }
+  }
+}

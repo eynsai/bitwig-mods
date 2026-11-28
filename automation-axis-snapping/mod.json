@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "automation-axis-snapping",
+    "name": "Interface: Automation Axis Snapping",
+    "version": "0.1.0-dev.1",
+    "author": "eynsai",
+    "description": "Dragging an automation point locks it to the axis the drag starts along, so it moves only in time or only in value, until the drag moves well off that axis.",
+    "area": "Interface",
+    "homepage": "https://github.com/eynsai/bitwig-mods/tree/main/automation-axis-snapping",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.4",
+    "platform": "linux",
+    "architecture": "x64"
+  },
+  "resources": {
+    "readme": { "kind": "file", "path": "README.md", "media_type": "text/markdown" }
+  },
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ],
+  "requires": [
+    { "id": "preferences-composition-framework", "min_version": "1.0.0" }
+  ]
+}

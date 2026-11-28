@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "better-zoom",
+    "name": "Interface: Better Zoom",
+    "version": "0.1.0-dev.1",
+    "author": "eynsai",
+    "description": "Scroll to zoom arranger lane and mixer strip sizes, while keeping content under the pointer in place.",
+    "area": "Interface",
+    "homepage": "https://github.com/eynsai/bitwig-mods/tree/main/better-zoom",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.4",
+    "platform": "linux",
+    "architecture": "x64"
+  },
+  "resources": {
+    "readme": { "kind": "file", "path": "README.md", "media_type": "text/markdown" }
+  }
+}
