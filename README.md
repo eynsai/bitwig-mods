@@ -6,7 +6,7 @@ My mods for Bitwig Studio, loaded by [Patchbay](https://github.com/shaboogen-dev
 |---|---|
 | [Interface: Scroll Actions](scroll-actions/README.md) | Choose what the wheel, trackpad scrolling and pinch do with each combination of Shift, Ctrl and Alt. |
 | [Interface: Better Zoom](better-zoom/README.md) | Scroll to zoom arranger lane and mixer strip sizes, keeping content under the pointer in place. |
-| [Interface: Automation Axis Snapping](automation-axis-snapping/README.md) | Dragging an automation point moves it only in time or only in value. |
+| [Automation: Axis Snapping](automation-axis-snapping/README.md) | Dragging an automation point moves it only in time or only in value. |
 | [Interface: Linux Drag Release Fix](linux-drag-release-fix/README.md) | On Linux, the pointer reappears where a drag ended instead of where it started. |
 
 ## Installing
@@ -15,7 +15,7 @@ With [Patchbay Launcher](https://github.com/arius77R/patchbay-launcher), add `ey
 
 Without it, download the mods' ZIPs from [Releases](https://github.com/eynsai/bitwig-mods/releases).
 In Patchbay, use **Mods → Add Mod…**, pick the ZIPs, enable the mods and click **Load**.
-Scroll Actions and Automation Axis Snapping also need **Framework: Settings**, which ships with Patchbay.
+Scroll Actions and Axis Snapping also need **Framework: Settings**, which ships with Patchbay.
 
 ## Building
 

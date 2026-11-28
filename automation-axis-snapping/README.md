@@ -1,4 +1,4 @@
-# Interface: Automation Axis Snapping
+# Automation: Axis Snapping
 
 ## Overview
 
